@@ -9,5 +9,5 @@
 - Vector Database > Stores the document segments that can be used for making a extraction
 - Containerization > Docker
 - Hosting > FastAPI
-- Observability > Prometheys, Grafana
+- Observability > Prometheus, Grafana
 
