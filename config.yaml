@@ -1,0 +1,6 @@
+project_folder: "d:\\1.Work\\WorkStation\\WorkSpace\\Projects\\RAG-based-Topic-Extractor"
+
+model: phi3:mini
+
+prompts:
+  keywords_extractor_template: "So I am giving you a text, what you have to do is extract the keywords from the text and make a list of all the keywords. Only include the most relevant Content related keywords based on the content on the page. I want all the keywords related to educational domains. Some examples for keywords: The text = {text}. Only give keywords list and do not include any description, just give a simple list"
